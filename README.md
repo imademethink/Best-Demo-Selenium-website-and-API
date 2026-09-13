@@ -32,6 +32,9 @@ Worthy sites for security testing
 
 ## Web Testing
 
+- [All types of elements](https://testautomationpractice.blogspot.com/) - All Types of elements
+- [Dummy Flight Ticket Booking](https://www.dummyticket.com) - For Flight ticket booking
+- [Dummy Flight Fares](https://dummyfares.com/book) - Dummy Flight Fares
 - [Automation Exercise](https://www.automationexercise.com/) - Website with API backend and test case examples to practice automation. Built by [Arjun Thakur](https://www.linkedin.com/in/arjun-thakur-36144b205/).
 - [Test Pages by Evil Tester](https://testpages.eviltester.com/styled/index.html) - A collection of pages for testing different components and functionality. [Evil Tester](https://www.eviltester.com/)
 - [Sweet Shop](https://sweetshop.netlify.app/) - Intentionally broken store used for technical testing by [Viv Richards](https://vivrichards.co.uk/tools/)
@@ -56,6 +59,7 @@ Worthy sites for security testing
 - [Todo List With Bugs](http://todolist.james.am/) - A simple todo list with bugs to find. [github repo](https://github.com/TheJambo/ToDoInterviewTest)
 - [QA Training Simulator](https://bugeater.web.app/) - Useful site to practice testing skills with a list of challenges.
 - [BugBug Demo SaaS App](https://demo-saas.bugbug.io/) - A SaaS app designed to practice building automated tests for the most common SaaS testing scenarios.
+- [Dummy Ticket Visa](https://www.dummyticketvisa.com/Default.aspx) - Dummy Ticket Visa
 
 ## Performance Testing
 
